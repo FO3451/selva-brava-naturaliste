@@ -27,4 +27,4 @@ form.addEventListener('submit',e=>{
 
 // Apparition douce au défilement
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.sheet,.methode__photos,.methode__text,.proofs li,.quote,.form').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+document.querySelectorAll('.sheet,.steps li,.proofs li,.quote').forEach(el=>{el.classList.add('reveal');io.observe(el)});
